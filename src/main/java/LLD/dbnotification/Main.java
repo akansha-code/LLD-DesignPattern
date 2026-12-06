@@ -10,5 +10,12 @@ public class Main {
         notificationService.sendNotification(event);
         user.optOut(NotificationType.EMAIL);
         notificationService.sendNotification(event);
+
+        User user2 = new User(1);
+        user2.optIn(NotificationType.EMAIL);
+        user2.optIn(NotificationType.PUSH);
+        Event event1 = new Event("Raju", user2,"Hey there");
+        NotificationService notificationService1 = new NotificationService();
+        notificationService1.sendNotification(event1);
     }
 }
