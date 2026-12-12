@@ -1,0 +1,19 @@
+Functional requirements:
+
+1. Building supports multiple elevators
+2. User request an elevator using a source and destionation floor
+3. Assign an elevator based on current floor and direction
+4. Prefer an elevator already moving toward the requested floor
+5. Each elevator operates on a separate thread
+6. Support multiple concurrent reuqest
+7. Serve stop using a SCAN-style scheduling algorithm
+8. pick up passengers before taing them to their destination
+
+
+Entities
+Directions
+ElevatorRequest (source, destionation, direction)
+Elevator id,currentFloor, direction,requests + addRequest() + run() + moveOneFloor()
+ElevatorScheduler getNextStop()
+ElevatorController elevators select the best elevator
+ElevatorSystem elevators,controller, executor

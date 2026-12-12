@@ -1,0 +1,24 @@
+functional requirement
+
+1. Parking lot have multiple floors
+2. Each floor contains parking spot
+3. Support Bike, car and truck
+4. Allocate available spot to matching vehicle
+5. Generate ticket as soon as the vehicle enters
+6. release parking when vehicle exit
+7. prevent the same vehicle being parked twice
+8. Display the number of available spots
+9. Handle concurrent parking request safely
+
+Entities
+ParkingLot
+ParkingFloor
+ParkingSpot
+Vehicle
+Ticket
+
+ParkingSpotManager
+
+
+
+
